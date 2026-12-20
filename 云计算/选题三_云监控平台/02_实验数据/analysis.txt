@@ -1,0 +1,68 @@
+
+== host_cpu (start 18:29:49) ==
+   ContainerHighCpuUsage inactive@18:29:49(+0s)
+   ContainerHighMemoryUsage inactive@18:29:49(+0s)
+   HostHighCpuUsage inactive@18:29:49(+0s) -> pending@18:30:30(+40s) -> firing@18:31:30(+101s) -> inactive@18:33:19(+209s)
+   HostHighMemoryUsage inactive@18:29:49(+0s)
+   HostHighDiskUsage inactive@18:29:49(+0s)
+   InstanceDown inactive@18:29:49(+0s)
+
+== container_cpu (start 18:50:46) ==
+   ContainerHighCpuUsage inactive@18:50:47(+0s) -> pending@18:51:40(+53s) -> firing@18:52:39(+112s) -> inactive@18:54:06(+200s)
+   ContainerHighMemoryUsage inactive@18:50:47(+0s)
+   HostHighCpuUsage inactive@18:50:47(+0s)
+   HostHighMemoryUsage inactive@18:50:47(+0s)
+   HostHighDiskUsage inactive@18:50:47(+0s)
+   InstanceDown inactive@18:50:47(+0s)
+
+== host_mem (start 18:56:30) ==
+   ContainerHighCpuUsage inactive@18:56:30(+0s)
+   ContainerHighMemoryUsage inactive@18:56:30(+0s)
+   HostHighCpuUsage inactive@18:56:30(+0s)
+   HostHighMemoryUsage inactive@18:56:30(+0s) -> pending@18:56:38(+8s) -> firing@18:57:39(+69s) -> inactive@18:59:09(+159s)
+   HostHighDiskUsage inactive@18:56:30(+0s)
+   InstanceDown inactive@18:56:30(+0s)
+
+== instance_down (start 18:46:34) ==
+   ContainerHighCpuUsage inactive@18:46:34(+0s)
+   ContainerHighMemoryUsage inactive@18:46:34(+0s)
+   HostHighCpuUsage inactive@18:46:34(+0s) -> pending@18:47:08(+34s) -> inactive@18:47:29(+54s) -> pending@18:48:29(+115s) -> inactive@18:48:44(+130s)
+   HostHighMemoryUsage inactive@18:46:34(+0s)
+   HostHighDiskUsage inactive@18:46:34(+0s)
+   InstanceDown inactive@18:46:34(+0s) -> pending@18:46:38(+4s) -> firing@18:47:08(+34s) -> inactive@18:48:23(+109s)
+
+== webhook records: 10
+   2026-12-18 10:31:33 firing HostHighCpuUsage |  | 近 1 分钟 CPU 平均使用率为 99.9%，已超过阈值 60% 并持续 1 分钟。
+   2026-12-18 10:33:18 resolved HostHighCpuUsage |  | 近 1 分钟 CPU 平均使用率为 66.8%，已超过阈值 60% 并持续 1 分钟。
+   2026-12-18 10:37:29 firing ContainerHighCpuUsage | cpu-stress | 容器 cpu-stress 近 1 分钟 CPU 占用达到整机算力的 49.6%，已超过阈值 40%。
+   2026-12-18 10:37:59 resolved ContainerHighCpuUsage | cpu-stress | 容器 cpu-stress 近 1 分钟 CPU 占用达到整机算力的 42.3%，已超过阈值 40%。
+   2026-12-18 10:47:13 firing InstanceDown | ubuntu-vm | 目标 ubuntu-vm 已超过 30 秒无法被抓取，请检查对应服务状态。
+   2026-12-18 10:48:28 resolved InstanceDown | ubuntu-vm | 目标 ubuntu-vm 已超过 30 秒无法被抓取，请检查对应服务状态。
+   2026-12-18 10:52:44 firing ContainerHighCpuUsage | cpu-stress | 容器 cpu-stress 近 1 分钟 CPU 占用达到整机算力的 49.9%，已超过阈值 40%。
+   2026-12-18 10:54:14 resolved ContainerHighCpuUsage | cpu-stress | 容器 cpu-stress 近 1 分钟 CPU 占用达到整机算力的 40.6%，已超过阈值 40%。
+   2026-12-18 10:57:43 firing HostHighMemoryUsage | ubuntu-vm | 内存使用率为 83.6%，已超过阈值 80% 并持续 1 分钟。
+   2026-12-18 10:59:13 resolved HostHighMemoryUsage | ubuntu-vm | 内存使用率为 83.5%，已超过阈值 80% 并持续 1 分钟。
+
+== Loki log lines per container (last 1h):
+   grafana: 1326
+   loki: 310
+   node-exporter: 110
+   promtail: 25
+   cadvisor: 21
+   prometheus: 21
+   alertmanager: 10
+   cpu-stress: 4
+
+== Loki container_cpu ({container="cpu-stress"}): 2 lines
+    18:50:48 stress: info: [1] dispatching hogs: 2 cpu, 0 io, 0 vm, 0 hdd
+    18:53:48 stress: info: [1] successful run completed in 180s
+
+== Loki instance_down ({container="node-exporter"}): 55 lines
+    18:48:15 ts=2026-12-18T10:48:15.926Z caller=node_exporter.go:193 level=info msg="Starting node_exporter" vers
+    18:48:15 ts=2026-12-18T10:48:15.930Z caller=node_exporter.go:194 level=info msg="Build context" build_context
+    18:48:15 ts=2026-12-18T10:48:15.932Z caller=filesystem_common.go:111 level=info collector=filesystem msg="Par
+    18:48:15 ts=2026-12-18T10:48:15.932Z caller=filesystem_common.go:113 level=info collector=filesystem msg="Par
+    18:48:15 ts=2026-12-18T10:48:15.932Z caller=diskstats_common.go:111 level=info collector=diskstats msg="Parse
+    18:48:15 ts=2026-12-18T10:48:15.932Z caller=diskstats_linux.go:265 level=error collector=diskstats msg="Faile
+
+summary saved -> data/summary.json

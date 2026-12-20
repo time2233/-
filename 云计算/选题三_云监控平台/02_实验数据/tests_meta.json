@@ -1,0 +1,354 @@
+[
+  {
+    "name": "host_cpu",
+    "t0": 1797589789.8541465,
+    "t1": 1797590091.6953118,
+    "transitions": [
+      {
+        "rule": "ContainerHighCpuUsage",
+        "from": null,
+        "to": "inactive",
+        "epoch": 1797589789.9,
+        "time": "18:29:49",
+        "elapsed": 0.0
+      },
+      {
+        "rule": "ContainerHighMemoryUsage",
+        "from": null,
+        "to": "inactive",
+        "epoch": 1797589789.9,
+        "time": "18:29:49",
+        "elapsed": 0.0
+      },
+      {
+        "rule": "HostHighCpuUsage",
+        "from": null,
+        "to": "inactive",
+        "epoch": 1797589789.9,
+        "time": "18:29:49",
+        "elapsed": 0.0
+      },
+      {
+        "rule": "HostHighMemoryUsage",
+        "from": null,
+        "to": "inactive",
+        "epoch": 1797589789.9,
+        "time": "18:29:49",
+        "elapsed": 0.0
+      },
+      {
+        "rule": "HostHighDiskUsage",
+        "from": null,
+        "to": "inactive",
+        "epoch": 1797589789.9,
+        "time": "18:29:49",
+        "elapsed": 0.0
+      },
+      {
+        "rule": "InstanceDown",
+        "from": null,
+        "to": "inactive",
+        "epoch": 1797589789.9,
+        "time": "18:29:49",
+        "elapsed": 0.0
+      },
+      {
+        "rule": "HostHighCpuUsage",
+        "from": "inactive",
+        "to": "pending",
+        "epoch": 1797589830.22,
+        "time": "18:30:30",
+        "elapsed": 40.4
+      },
+      {
+        "rule": "HostHighCpuUsage",
+        "from": "pending",
+        "to": "firing",
+        "epoch": 1797589890.48,
+        "time": "18:31:30",
+        "elapsed": 100.6
+      },
+      {
+        "rule": "HostHighCpuUsage",
+        "from": "firing",
+        "to": "inactive",
+        "epoch": 1797589999.22,
+        "time": "18:33:19",
+        "elapsed": 209.4
+      }
+    ],
+    "total_secs": 300
+  },
+  {
+    "name": "instance_down",
+    "t0": 1797590794.6374476,
+    "t1": 1797591014.8196816,
+    "transitions": [
+      {
+        "rule": "ContainerHighCpuUsage",
+        "from": null,
+        "to": "inactive",
+        "epoch": 1797590794.81,
+        "time": "18:46:34",
+        "elapsed": 0.2
+      },
+      {
+        "rule": "ContainerHighMemoryUsage",
+        "from": null,
+        "to": "inactive",
+        "epoch": 1797590794.81,
+        "time": "18:46:34",
+        "elapsed": 0.2
+      },
+      {
+        "rule": "HostHighCpuUsage",
+        "from": null,
+        "to": "inactive",
+        "epoch": 1797590794.81,
+        "time": "18:46:34",
+        "elapsed": 0.2
+      },
+      {
+        "rule": "HostHighMemoryUsage",
+        "from": null,
+        "to": "inactive",
+        "epoch": 1797590794.81,
+        "time": "18:46:34",
+        "elapsed": 0.2
+      },
+      {
+        "rule": "HostHighDiskUsage",
+        "from": null,
+        "to": "inactive",
+        "epoch": 1797590794.81,
+        "time": "18:46:34",
+        "elapsed": 0.2
+      },
+      {
+        "rule": "InstanceDown",
+        "from": null,
+        "to": "inactive",
+        "epoch": 1797590794.81,
+        "time": "18:46:34",
+        "elapsed": 0.2
+      },
+      {
+        "rule": "InstanceDown",
+        "from": "inactive",
+        "to": "pending",
+        "epoch": 1797590798.83,
+        "time": "18:46:38",
+        "elapsed": 4.2
+      },
+      {
+        "rule": "HostHighCpuUsage",
+        "from": "inactive",
+        "to": "pending",
+        "epoch": 1797590828.95,
+        "time": "18:47:08",
+        "elapsed": 34.3
+      },
+      {
+        "rule": "InstanceDown",
+        "from": "pending",
+        "to": "firing",
+        "epoch": 1797590828.95,
+        "time": "18:47:08",
+        "elapsed": 34.3
+      },
+      {
+        "rule": "HostHighCpuUsage",
+        "from": "pending",
+        "to": "inactive",
+        "epoch": 1797590849.06,
+        "time": "18:47:29",
+        "elapsed": 54.4
+      },
+      {
+        "rule": "InstanceDown",
+        "from": "firing",
+        "to": "inactive",
+        "epoch": 1797590903.98,
+        "time": "18:48:23",
+        "elapsed": 109.3
+      },
+      {
+        "rule": "HostHighCpuUsage",
+        "from": "inactive",
+        "to": "pending",
+        "epoch": 1797590909.99,
+        "time": "18:48:29",
+        "elapsed": 115.4
+      },
+      {
+        "rule": "HostHighCpuUsage",
+        "from": "pending",
+        "to": "inactive",
+        "epoch": 1797590924.14,
+        "time": "18:48:44",
+        "elapsed": 129.5
+      }
+    ],
+    "total_secs": 220
+  },
+  {
+    "name": "container_cpu",
+    "t0": 1797591046.979695,
+    "t1": 1797591347.3547356,
+    "transitions": [
+      {
+        "rule": "ContainerHighCpuUsage",
+        "from": null,
+        "to": "inactive",
+        "epoch": 1797591047.27,
+        "time": "18:50:47",
+        "elapsed": 0.3
+      },
+      {
+        "rule": "ContainerHighMemoryUsage",
+        "from": null,
+        "to": "inactive",
+        "epoch": 1797591047.27,
+        "time": "18:50:47",
+        "elapsed": 0.3
+      },
+      {
+        "rule": "HostHighCpuUsage",
+        "from": null,
+        "to": "inactive",
+        "epoch": 1797591047.27,
+        "time": "18:50:47",
+        "elapsed": 0.3
+      },
+      {
+        "rule": "HostHighMemoryUsage",
+        "from": null,
+        "to": "inactive",
+        "epoch": 1797591047.27,
+        "time": "18:50:47",
+        "elapsed": 0.3
+      },
+      {
+        "rule": "HostHighDiskUsage",
+        "from": null,
+        "to": "inactive",
+        "epoch": 1797591047.27,
+        "time": "18:50:47",
+        "elapsed": 0.3
+      },
+      {
+        "rule": "InstanceDown",
+        "from": null,
+        "to": "inactive",
+        "epoch": 1797591047.27,
+        "time": "18:50:47",
+        "elapsed": 0.3
+      },
+      {
+        "rule": "ContainerHighCpuUsage",
+        "from": "inactive",
+        "to": "pending",
+        "epoch": 1797591100.27,
+        "time": "18:51:40",
+        "elapsed": 53.3
+      },
+      {
+        "rule": "ContainerHighCpuUsage",
+        "from": "pending",
+        "to": "firing",
+        "epoch": 1797591159.22,
+        "time": "18:52:39",
+        "elapsed": 112.2
+      },
+      {
+        "rule": "ContainerHighCpuUsage",
+        "from": "firing",
+        "to": "inactive",
+        "epoch": 1797591246.61,
+        "time": "18:54:06",
+        "elapsed": 199.6
+      }
+    ],
+    "total_secs": 300
+  },
+  {
+    "name": "host_mem",
+    "t0": 1797591390.530287,
+    "t1": 1797591662.367701,
+    "transitions": [
+      {
+        "rule": "ContainerHighCpuUsage",
+        "from": null,
+        "to": "inactive",
+        "epoch": 1797591390.54,
+        "time": "18:56:30",
+        "elapsed": 0.0
+      },
+      {
+        "rule": "ContainerHighMemoryUsage",
+        "from": null,
+        "to": "inactive",
+        "epoch": 1797591390.54,
+        "time": "18:56:30",
+        "elapsed": 0.0
+      },
+      {
+        "rule": "HostHighCpuUsage",
+        "from": null,
+        "to": "inactive",
+        "epoch": 1797591390.54,
+        "time": "18:56:30",
+        "elapsed": 0.0
+      },
+      {
+        "rule": "HostHighMemoryUsage",
+        "from": null,
+        "to": "inactive",
+        "epoch": 1797591390.54,
+        "time": "18:56:30",
+        "elapsed": 0.0
+      },
+      {
+        "rule": "HostHighDiskUsage",
+        "from": null,
+        "to": "inactive",
+        "epoch": 1797591390.54,
+        "time": "18:56:30",
+        "elapsed": 0.0
+      },
+      {
+        "rule": "InstanceDown",
+        "from": null,
+        "to": "inactive",
+        "epoch": 1797591390.54,
+        "time": "18:56:30",
+        "elapsed": 0.0
+      },
+      {
+        "rule": "HostHighMemoryUsage",
+        "from": "inactive",
+        "to": "pending",
+        "epoch": 1797591398.64,
+        "time": "18:56:38",
+        "elapsed": 8.1
+      },
+      {
+        "rule": "HostHighMemoryUsage",
+        "from": "pending",
+        "to": "firing",
+        "epoch": 1797591459.08,
+        "time": "18:57:39",
+        "elapsed": 68.5
+      },
+      {
+        "rule": "HostHighMemoryUsage",
+        "from": "firing",
+        "to": "inactive",
+        "epoch": 1797591549.65,
+        "time": "18:59:09",
+        "elapsed": 159.1
+      }
+    ],
+    "total_secs": 270
+  }
+]

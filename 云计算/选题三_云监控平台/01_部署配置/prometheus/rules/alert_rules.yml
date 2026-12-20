@@ -1,0 +1,72 @@
+groups:
+  - name: host-alerts
+    interval: 5s
+    rules:
+      - alert: HostHighCpuUsage
+        expr: (100 - avg(rate(node_cpu_seconds_total{mode="idle"}[1m])) * 100) > 60
+        for: 1m
+        labels:
+          severity: warning
+          category: host
+        annotations:
+          summary: "宿主机 CPU 使用率过高 ({{ $labels.instance }})"
+          description: >-
+            近 1 分钟 CPU 平均使用率为 {{ printf "%.1f" $value }}%，已超过阈值 60% 并持续 1 分钟。
+
+      - alert: HostHighMemoryUsage
+        expr: (1 - node_memory_MemAvailable_bytes / node_memory_MemTotal_bytes) * 100 > 80
+        for: 1m
+        labels:
+          severity: warning
+          category: host
+        annotations:
+          summary: "宿主机内存使用率过高 ({{ $labels.instance }})"
+          description: >-
+            内存使用率为 {{ printf "%.1f" $value }}%，已超过阈值 80% 并持续 1 分钟。
+
+      - alert: HostHighDiskUsage
+        expr: (1 - node_filesystem_avail_bytes{mountpoint="/",fstype!="rootfs"} / node_filesystem_size_bytes{mountpoint="/",fstype!="rootfs"}) * 100 > 85
+        for: 1m
+        labels:
+          severity: warning
+          category: host
+        annotations:
+          summary: "宿主机根分区磁盘使用率过高 ({{ $labels.instance }})"
+          description: >-
+            根分区使用率为 {{ printf "%.1f" $value }}%，已超过阈值 85% 并持续 1 分钟。
+
+      - alert: InstanceDown
+        expr: up == 0
+        for: 30s
+        labels:
+          severity: critical
+          category: availability
+        annotations:
+          summary: "采集目标 {{ $labels.job }} 失联"
+          description: >-
+            目标 {{ $labels.instance }} 已超过 30 秒无法被抓取，请检查对应服务状态。
+
+  - name: container-alerts
+    interval: 5s
+    rules:
+      - alert: ContainerHighCpuUsage
+        expr: sum by (name) (rate(container_cpu_usage_seconds_total{name!=""}[1m])) / scalar(count(node_cpu_seconds_total{mode="idle"})) * 100 > 40
+        for: 1m
+        labels:
+          severity: warning
+          category: container
+        annotations:
+          summary: "容器 {{ $labels.name }} CPU 占用过高"
+          description: >-
+            容器 {{ $labels.name }} 近 1 分钟 CPU 占用达到整机算力的 {{ printf "%.1f" $value }}%，已超过阈值 40%。
+
+      - alert: ContainerHighMemoryUsage
+        expr: sum by (name) (container_memory_working_set_bytes{name!=""}) / 1024 / 1024 > 350
+        for: 1m
+        labels:
+          severity: warning
+          category: container
+        annotations:
+          summary: "容器 {{ $labels.name }} 内存占用过高"
+          description: >-
+            容器 {{ $labels.name }} 内存工作集为 {{ printf "%.1f" $value }} MB，已超过阈值 350 MB。

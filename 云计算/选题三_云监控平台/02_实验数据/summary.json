@@ -1,0 +1,467 @@
+{
+  "tests": {
+    "host_cpu": {
+      "t0": 1797589789.8541465,
+      "t1": 1797590091.6953118,
+      "t0_str": "18:29:49",
+      "t1_str": "18:34:51",
+      "transitions": {
+        "ContainerHighCpuUsage": [
+          {
+            "epoch": 1797589789.897,
+            "time": "18:29:49",
+            "state": "inactive",
+            "rel": 0.0
+          }
+        ],
+        "ContainerHighMemoryUsage": [
+          {
+            "epoch": 1797589789.897,
+            "time": "18:29:49",
+            "state": "inactive",
+            "rel": 0.0
+          }
+        ],
+        "HostHighCpuUsage": [
+          {
+            "epoch": 1797589789.897,
+            "time": "18:29:49",
+            "state": "inactive",
+            "rel": 0.0
+          },
+          {
+            "epoch": 1797589830.218,
+            "time": "18:30:30",
+            "state": "pending",
+            "rel": 40.4
+          },
+          {
+            "epoch": 1797589890.483,
+            "time": "18:31:30",
+            "state": "firing",
+            "rel": 100.6
+          },
+          {
+            "epoch": 1797589999.216,
+            "time": "18:33:19",
+            "state": "inactive",
+            "rel": 209.4
+          }
+        ],
+        "HostHighMemoryUsage": [
+          {
+            "epoch": 1797589789.897,
+            "time": "18:29:49",
+            "state": "inactive",
+            "rel": 0.0
+          }
+        ],
+        "HostHighDiskUsage": [
+          {
+            "epoch": 1797589789.897,
+            "time": "18:29:49",
+            "state": "inactive",
+            "rel": 0.0
+          }
+        ],
+        "InstanceDown": [
+          {
+            "epoch": 1797589789.897,
+            "time": "18:29:49",
+            "state": "inactive",
+            "rel": 0.0
+          }
+        ]
+      },
+      "cpu_baseline": 6.2,
+      "cpu_peak": 100.0,
+      "cpu_peak_time": "18:30:59",
+      "cpu_steady_avg": 99.9,
+      "load1_peak": 2.38,
+      "load1_baseline": 1.07
+    },
+    "container_cpu": {
+      "t0": 1797591046.979695,
+      "t1": 1797591347.3547356,
+      "t0_str": "18:50:46",
+      "t1_str": "18:55:47",
+      "transitions": {
+        "ContainerHighCpuUsage": [
+          {
+            "epoch": 1797591047.267,
+            "time": "18:50:47",
+            "state": "inactive",
+            "rel": 0.3
+          },
+          {
+            "epoch": 1797591100.272,
+            "time": "18:51:40",
+            "state": "pending",
+            "rel": 53.3
+          },
+          {
+            "epoch": 1797591159.221,
+            "time": "18:52:39",
+            "state": "firing",
+            "rel": 112.2
+          },
+          {
+            "epoch": 1797591246.607,
+            "time": "18:54:06",
+            "state": "inactive",
+            "rel": 199.6
+          }
+        ],
+        "ContainerHighMemoryUsage": [
+          {
+            "epoch": 1797591047.267,
+            "time": "18:50:47",
+            "state": "inactive",
+            "rel": 0.3
+          }
+        ],
+        "HostHighCpuUsage": [
+          {
+            "epoch": 1797591047.267,
+            "time": "18:50:47",
+            "state": "inactive",
+            "rel": 0.3
+          }
+        ],
+        "HostHighMemoryUsage": [
+          {
+            "epoch": 1797591047.267,
+            "time": "18:50:47",
+            "state": "inactive",
+            "rel": 0.3
+          }
+        ],
+        "HostHighDiskUsage": [
+          {
+            "epoch": 1797591047.267,
+            "time": "18:50:47",
+            "state": "inactive",
+            "rel": 0.3
+          }
+        ],
+        "InstanceDown": [
+          {
+            "epoch": 1797591047.267,
+            "time": "18:50:47",
+            "state": "inactive",
+            "rel": 0.3
+          }
+        ]
+      },
+      "stress_peak": 50.0,
+      "stress_peak_time": "18:53:51",
+      "stress_steady_avg": 49.7,
+      "host_cpu_peak": 58.9
+    },
+    "host_mem": {
+      "t0": 1797591390.530287,
+      "t1": 1797591662.367701,
+      "t0_str": "18:56:30",
+      "t1_str": "19:01:02",
+      "transitions": {
+        "ContainerHighCpuUsage": [
+          {
+            "epoch": 1797591390.539,
+            "time": "18:56:30",
+            "state": "inactive",
+            "rel": 0.0
+          }
+        ],
+        "ContainerHighMemoryUsage": [
+          {
+            "epoch": 1797591390.539,
+            "time": "18:56:30",
+            "state": "inactive",
+            "rel": 0.0
+          }
+        ],
+        "HostHighCpuUsage": [
+          {
+            "epoch": 1797591390.539,
+            "time": "18:56:30",
+            "state": "inactive",
+            "rel": 0.0
+          }
+        ],
+        "HostHighMemoryUsage": [
+          {
+            "epoch": 1797591390.539,
+            "time": "18:56:30",
+            "state": "inactive",
+            "rel": 0.0
+          },
+          {
+            "epoch": 1797591398.643,
+            "time": "18:56:38",
+            "state": "pending",
+            "rel": 8.1
+          },
+          {
+            "epoch": 1797591459.08,
+            "time": "18:57:39",
+            "state": "firing",
+            "rel": 68.5
+          },
+          {
+            "epoch": 1797591549.647,
+            "time": "18:59:09",
+            "state": "inactive",
+            "rel": 159.1
+          }
+        ],
+        "HostHighDiskUsage": [
+          {
+            "epoch": 1797591390.539,
+            "time": "18:56:30",
+            "state": "inactive",
+            "rel": 0.0
+          }
+        ],
+        "InstanceDown": [
+          {
+            "epoch": 1797591390.539,
+            "time": "18:56:30",
+            "state": "inactive",
+            "rel": 0.0
+          }
+        ]
+      },
+      "mem_peak": 84.2,
+      "mem_peak_time": "18:56:45",
+      "mem_baseline": 71.3,
+      "mem_steady_avg": 83.4
+    },
+    "instance_down": {
+      "t0": 1797590794.6374476,
+      "t1": 1797591014.8196816,
+      "t0_str": "18:46:34",
+      "t1_str": "18:50:14",
+      "transitions": {
+        "ContainerHighCpuUsage": [
+          {
+            "epoch": 1797590794.805,
+            "time": "18:46:34",
+            "state": "inactive",
+            "rel": 0.2
+          }
+        ],
+        "ContainerHighMemoryUsage": [
+          {
+            "epoch": 1797590794.805,
+            "time": "18:46:34",
+            "state": "inactive",
+            "rel": 0.2
+          }
+        ],
+        "HostHighCpuUsage": [
+          {
+            "epoch": 1797590794.805,
+            "time": "18:46:34",
+            "state": "inactive",
+            "rel": 0.2
+          },
+          {
+            "epoch": 1797590828.947,
+            "time": "18:47:08",
+            "state": "pending",
+            "rel": 34.3
+          },
+          {
+            "epoch": 1797590849.061,
+            "time": "18:47:29",
+            "state": "inactive",
+            "rel": 54.4
+          },
+          {
+            "epoch": 1797590909.995,
+            "time": "18:48:29",
+            "state": "pending",
+            "rel": 115.4
+          },
+          {
+            "epoch": 1797590924.139,
+            "time": "18:48:44",
+            "state": "inactive",
+            "rel": 129.5
+          }
+        ],
+        "HostHighMemoryUsage": [
+          {
+            "epoch": 1797590794.805,
+            "time": "18:46:34",
+            "state": "inactive",
+            "rel": 0.2
+          }
+        ],
+        "HostHighDiskUsage": [
+          {
+            "epoch": 1797590794.805,
+            "time": "18:46:34",
+            "state": "inactive",
+            "rel": 0.2
+          }
+        ],
+        "InstanceDown": [
+          {
+            "epoch": 1797590794.805,
+            "time": "18:46:34",
+            "state": "inactive",
+            "rel": 0.2
+          },
+          {
+            "epoch": 1797590798.831,
+            "time": "18:46:38",
+            "state": "pending",
+            "rel": 4.2
+          },
+          {
+            "epoch": 1797590828.947,
+            "time": "18:47:08",
+            "state": "firing",
+            "rel": 34.3
+          },
+          {
+            "epoch": 1797590903.981,
+            "time": "18:48:23",
+            "state": "inactive",
+            "rel": 109.3
+          }
+        ]
+      },
+      "down_samples": 21,
+      "down_from": "18:46:39",
+      "down_to": "18:48:19"
+    }
+  },
+  "webhook": [
+    {
+      "status": "firing",
+      "alertname": "HostHighCpuUsage",
+      "severity": "warning",
+      "instance": "",
+      "summary": "宿主机 CPU 使用率过高 ()",
+      "description": "近 1 分钟 CPU 平均使用率为 99.9%，已超过阈值 60% 并持续 1 分钟。",
+      "startsAt": "2026-12-18T10:31:28.46Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "received_at": "2026-12-18 10:31:33"
+    },
+    {
+      "status": "resolved",
+      "alertname": "HostHighCpuUsage",
+      "severity": "warning",
+      "instance": "",
+      "summary": "宿主机 CPU 使用率过高 ()",
+      "description": "近 1 分钟 CPU 平均使用率为 66.8%，已超过阈值 60% 并持续 1 分钟。",
+      "startsAt": "2026-12-18T10:31:28.46Z",
+      "endsAt": "2026-12-18T10:33:18.46Z",
+      "received_at": "2026-12-18 10:33:18"
+    },
+    {
+      "status": "firing",
+      "alertname": "ContainerHighCpuUsage",
+      "severity": "warning",
+      "instance": "cpu-stress",
+      "summary": "容器 cpu-stress CPU 占用过高",
+      "description": "容器 cpu-stress 近 1 分钟 CPU 占用达到整机算力的 49.6%，已超过阈值 40%。",
+      "startsAt": "2026-12-18T10:37:24.625Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "received_at": "2026-12-18 10:37:29"
+    },
+    {
+      "status": "resolved",
+      "alertname": "ContainerHighCpuUsage",
+      "severity": "warning",
+      "instance": "cpu-stress",
+      "summary": "容器 cpu-stress CPU 占用过高",
+      "description": "容器 cpu-stress 近 1 分钟 CPU 占用达到整机算力的 42.3%，已超过阈值 40%。",
+      "startsAt": "2026-12-18T10:37:24.625Z",
+      "endsAt": "2026-12-18T10:37:49.625Z",
+      "received_at": "2026-12-18 10:37:59"
+    },
+    {
+      "status": "firing",
+      "alertname": "InstanceDown",
+      "severity": "critical",
+      "instance": "ubuntu-vm",
+      "summary": "采集目标 node-exporter 失联",
+      "description": "目标 ubuntu-vm 已超过 30 秒无法被抓取，请检查对应服务状态。",
+      "startsAt": "2026-12-18T10:47:08.46Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "received_at": "2026-12-18 10:47:13"
+    },
+    {
+      "status": "resolved",
+      "alertname": "InstanceDown",
+      "severity": "critical",
+      "instance": "ubuntu-vm",
+      "summary": "采集目标 node-exporter 失联",
+      "description": "目标 ubuntu-vm 已超过 30 秒无法被抓取，请检查对应服务状态。",
+      "startsAt": "2026-12-18T10:47:08.46Z",
+      "endsAt": "2026-12-18T10:48:23.46Z",
+      "received_at": "2026-12-18 10:48:28"
+    },
+    {
+      "status": "firing",
+      "alertname": "ContainerHighCpuUsage",
+      "severity": "warning",
+      "instance": "cpu-stress",
+      "summary": "容器 cpu-stress CPU 占用过高",
+      "description": "容器 cpu-stress 近 1 分钟 CPU 占用达到整机算力的 49.9%，已超过阈值 40%。",
+      "startsAt": "2026-12-18T10:52:39.625Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "received_at": "2026-12-18 10:52:44"
+    },
+    {
+      "status": "resolved",
+      "alertname": "ContainerHighCpuUsage",
+      "severity": "warning",
+      "instance": "cpu-stress",
+      "summary": "容器 cpu-stress CPU 占用过高",
+      "description": "容器 cpu-stress 近 1 分钟 CPU 占用达到整机算力的 40.6%，已超过阈值 40%。",
+      "startsAt": "2026-12-18T10:52:39.625Z",
+      "endsAt": "2026-12-18T10:54:04.625Z",
+      "received_at": "2026-12-18 10:54:14"
+    },
+    {
+      "status": "firing",
+      "alertname": "HostHighMemoryUsage",
+      "severity": "warning",
+      "instance": "ubuntu-vm",
+      "summary": "宿主机内存使用率过高 (ubuntu-vm)",
+      "description": "内存使用率为 83.6%，已超过阈值 80% 并持续 1 分钟。",
+      "startsAt": "2026-12-18T10:57:38.46Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "received_at": "2026-12-18 10:57:43"
+    },
+    {
+      "status": "resolved",
+      "alertname": "HostHighMemoryUsage",
+      "severity": "warning",
+      "instance": "ubuntu-vm",
+      "summary": "宿主机内存使用率过高 (ubuntu-vm)",
+      "description": "内存使用率为 83.5%，已超过阈值 80% 并持续 1 分钟。",
+      "startsAt": "2026-12-18T10:57:38.46Z",
+      "endsAt": "2026-12-18T10:59:08.46Z",
+      "received_at": "2026-12-18 10:59:13"
+    }
+  ],
+  "loki_counts": {
+    "alertmanager": 10,
+    "cadvisor": 21,
+    "cpu-stress": 4,
+    "grafana": 1326,
+    "loki": 310,
+    "node-exporter": 110,
+    "prometheus": 21,
+    "promtail": 25
+  },
+  "loki_lines": {
+    "container_cpu": 2,
+    "instance_down": 55
+  }
+}

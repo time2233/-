@@ -1,0 +1,15 @@
+global:
+  resolve_timeout: 1m
+
+route:
+  group_by: ["alertname", "instance"]
+  group_wait: 5s
+  group_interval: 15s
+  repeat_interval: 2h
+  receiver: "webhook-receiver"
+
+receivers:
+  - name: "webhook-receiver"
+    webhook_configs:
+      - url: "http://webhook:5001/alert"
+        send_resolved: true

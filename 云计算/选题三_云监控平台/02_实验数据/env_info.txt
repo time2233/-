@@ -1,0 +1,30 @@
+== date ==
+2026-12-18 18:29:49 CST
+== os ==
+Ubuntu 20.04.6 LTS
+== kernel ==
+5.15.0-67-generic
+== cpu ==
+CPU(s):                          2
+Model name:                      12th Gen Intel(R) Core(TM) i5-12450H
+== mem ==
+              total        used        free      shared  buff/cache   available
+Mem:          3.8Gi       2.4Gi       101Mi       3.0Mi       1.3Gi       1.1Gi
+Swap:         923Mi       865Mi        57Mi
+== disk ==
+/dev/sda5        20G   15G  4.0G  78% /
+== docker ==
+Docker version 26.1.3, build 26.1.3-0ubuntu1~20.04.1
+Docker Compose version 2.27.1+ds1-0ubuntu1~20.04.1
+== images ==
+python:3.12-alpine 49MB
+grafana/grafana:11.2.0 478MB
+prom/prometheus:v2.53.2 271MB
+grafana/promtail:3.1.1 185MB
+grafana/loki:3.1.1 85.2MB
+prom/node-exporter:v1.8.2 23.3MB
+gcr.m.daocloud.io/cadvisor/cadvisor:v0.49.1 80.8MB
+prom/alertmanager:v0.27.0 70.3MB
+polinux/stress:latest 9.74MB
+== ip ==
+192.168.220.129 172.17.0.1 172.18.0.1 
